@@ -1,18 +1,18 @@
-{% set version = "0.61" %}
+{% set version = "0.63" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-xfun
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/xfun_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/xfun/xfun_{{ version }}.tar.gz
-  sha256: b0deb0e2aff784e511545193e5583fc2df3a98bc877287280f19341661769530
+  sha256: 2e9673f8060ee6b6138ac8c8d2367bb2d510d4b6175777281d9cb2537eda9d66
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
